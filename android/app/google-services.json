@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787836012495",
+    "project_id": "bintakhim-immo-7301e",
+    "storage_bucket": "bintakhim-immo-7301e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787836012495:android:b52963fff7e9d020a2b4ba",
+        "android_client_info": {
+          "package_name": "com.bintakhim.immo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPFH5qVdi_722Xi25a9yzvlzU1Twxrv4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
